@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 import base64, json, re, urllib.request, pathlib
-SRC='https://raw.githubusercontent.com/Created-By/Telegram--Eag1e_YT/refs/heads/main/Hiddify-Next'
+SRC='https://raw.githubusercontent.com/Created-By/Telegram-Eag1e_YT/main/%40Eag1e_YT'
 OUT=pathlib.Path('VayNora')
 text=urllib.request.urlopen(SRC,timeout=30).read().decode('utf-8','ignore')
 lines=[]
